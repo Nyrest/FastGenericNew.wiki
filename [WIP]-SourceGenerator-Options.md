@@ -35,7 +35,7 @@ Indicates whether methods `FastNew.GetCreateInstance` should be generated
 Indicates whether `CreateInstance` can use the non-public constructors.  
 This also affects trimmable related attributes.
 
-## Namespace
+## **FastNew_Namespace**
 > Type:    **String**  
 > Default: `FastGenericNew`
 
