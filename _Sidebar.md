@@ -1,3 +1,5 @@
+***
+
 <div align="center">
 <img src="https://github.com/Nyerst/FastGenericNew/raw/main/Logo.png" width="100" style="margin:0" />
 <p>FastGenericNew</p>
