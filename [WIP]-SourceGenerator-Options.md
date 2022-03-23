@@ -29,7 +29,7 @@ Indicates whether internal classes `FastNew<...>` should be marked as public or 
 > Type:    **Boolean**  
 > Default: `true`
 
-Indicates whether methods `FastNew.CreateInstance` should be generated
+Indicates whether `FastNew.CreateInstance` should be generated
 
 ## **GenerateTryCreateInstance**
 
@@ -40,7 +40,7 @@ Indicates whether methods `FastNew.CreateInstance` should be generated
 > Type:    **Boolean**  
 > Default: `true`
 
-Indicates whether methods `FastNew.TryCreateInstance` should be generated
+Indicates whether `FastNew.TryCreateInstance` should be generated
 
 ## **GenerateTypeCreateInstance**
 
@@ -51,7 +51,7 @@ Indicates whether methods `FastNew.TryCreateInstance` should be generated
 > Type:    **Boolean**  
 > Default: `true`
 
-Indicates whether methods `FastNew.GetCreateInstance` should be generated
+Indicates whether `FastNew.GetCreateInstance` should be generated
 
 ## **NonPublicConstructorSupport**
 
