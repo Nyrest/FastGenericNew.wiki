@@ -5,7 +5,6 @@
 <p>FastGenericNew</p>
 </div>
 
-***
 
 
 ## Introduction
