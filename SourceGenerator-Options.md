@@ -155,6 +155,7 @@ This option is used to debug the library.
 > Type:    **Boolean**  
 > Default: `false`
 
-Indicates whether FastGenericNew is allowed to use unsafe implementation.
-Enables `FastNew.CreateInstance<T>` to call CLR API `RuntimeTypeHandle_GetActivationInfo`.
-This can significantly improve first-call initialization speed, but slightly decrease the performance of `FastNew.CreateInstance<T>` (about 1ns)
+Indicates whether FastGenericNew is allowed to use unsafe implementation.  
+Enables `FastNew.CreateInstance<T>` to call CLR API `RuntimeTypeHandle_GetActivationInfo` if available at runtime.  
+This can significantly improve first-call initialization speed (Almost the same as `Activator`)  
+But may also slightly decrease the performance of `FastNew.CreateInstance<T>` (about 1ns, still much faster than `Activator` )
