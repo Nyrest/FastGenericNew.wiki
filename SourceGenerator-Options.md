@@ -149,7 +149,7 @@ This option is used to debug the library.
 ## **AllowUnsafeImplementation**
 
 ```csproj
-<FastNew_OutputGenerationInfo>false</FastNew_OutputGenerationInfo>
+<FastNew_AllowUnsafeImplementation>false</FastNew_AllowUnsafeImplementation>
 ```  
 
 > Type:    **Boolean**  
