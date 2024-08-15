@@ -20,7 +20,7 @@ Indicates the maximum number of parameters supported by `FastNew.CreateInstance`
 
 Indicates whether internal classes `FastNew<...>` should be marked as public or internal
 
-## **PublicFastNeww**
+## **PublicFastNew**
 
 ```csproj
 <FastNew_PublicFastNew>false</FastNew_PublicFastNew>
